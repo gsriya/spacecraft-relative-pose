@@ -1,0 +1,4 @@
+numpy
+opencv-python-headless
+pybind11
+pytest
